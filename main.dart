@@ -1,8 +1,5 @@
-//A mettre au debut du fichier 
-
 import 'dart:io';
 import 'dictionnaire.dart';
-import 'motsecret.dart';
 import 'resultatessai.dart';
 
 //Partie 4:main (interface console)
